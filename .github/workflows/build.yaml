@@ -64,7 +64,7 @@ jobs:
         uses: actions-rs/cargo@v1
         with:
           command: build
-          args: --release --all-features --target=${{ matrix.job.target }} --features openssl-sys/vendored
+          args: --release --all-features --target=${{ matrix.job.target }}
           use-cross: true  
 
       - name: Exec chmod
